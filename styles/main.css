@@ -131,9 +131,10 @@ h1, h2, h3, h4, h5, h6 {
     color: #2c3e50;
 }
 
-.nav-logo i {
+.nav-logo-img {
+    height: 40px;
+    width: auto;
     margin-right: 10px;
-    color: #3498db;
 }
 
 .nav-menu {
@@ -835,7 +836,7 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Footer */
 .footer {
-    background: #2c3e50;
+    background: #3b4f67;
     color: white;
     padding: 3rem 0 1rem;
 }
@@ -855,9 +856,10 @@ h1, h2, h3, h4, h5, h6 {
     margin-bottom: 1rem;
 }
 
-.footer-logo i {
+.footer-logo img.nav-logo-img {
+    height: 36px;
+    width: auto;
     margin-right: 10px;
-    color: #3498db;
 }
 
 .footer-section h4 {
@@ -892,7 +894,7 @@ h1, h2, h3, h4, h5, h6 {
     display: inline-block;
     width: 40px;
     height: 40px;
-    background: #34495e;
+    background: #4a627c;
     color: white;
     text-align: center;
     line-height: 40px;
@@ -907,7 +909,7 @@ h1, h2, h3, h4, h5, h6 {
 .footer-bottom {
     text-align: center;
     padding-top: 2rem;
-    border-top: 1px solid #34495e;
+    border-top: 1px solid #50647c;
     color: #bdc3c7;
 }
 

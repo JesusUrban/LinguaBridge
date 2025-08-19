@@ -4,16 +4,13 @@ class StudentDashboard {
     constructor() {
         this.currentStudent = null;
         this.studentsData = null;
-        this.i18n = new StudentI18n();
         this.init();
     }
 
     async init() {
         await this.loadStudentsData();
-        await this.i18n.init();
         this.setupEventListeners();
         this.checkLoginStatus();
-        this.applyPreferredLanguage();
     }
 
     async loadStudentsData() {
@@ -44,19 +41,6 @@ class StudentDashboard {
     }
 
     setupEventListeners() {
-        // Language switcher
-        const langButtons = document.querySelectorAll('.lang-btn');
-        langButtons.forEach(btn => {
-            btn.addEventListener('click', (e) => {
-                const lang = e.target.getAttribute('data-lang');
-                this.i18n.setLanguage(lang);
-                // Update active button
-                document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
-                const activeBtn = document.querySelector(`[data-lang="${lang}"]`);
-                if (activeBtn) activeBtn.classList.add('active');
-            });
-        });
-
         // Login form submission
         const loginForm = document.getElementById('loginForm');
         if (loginForm) {
@@ -143,7 +127,7 @@ class StudentDashboard {
         const password = document.getElementById('loginPassword').value;
 
         if (!email || !password) {
-            this.showNotification(this.i18n.getText('student.notifications.fillAll'), 'error');
+            this.showNotification('Please fill in all fields', 'error');
             return;
         }
 
@@ -156,9 +140,9 @@ class StudentDashboard {
             localStorage.setItem('currentStudent', JSON.stringify(student));
             this.closeModal();
             this.showDashboard();
-            this.showNotification(this.i18n.interpolate('student.notifications.welcomeBack', { name: student.name }), 'success');
+            this.showNotification(`Welcome back, ${student.name}!`, 'success');
         } else {
-            this.showNotification(this.i18n.getText('student.notifications.invalidCredentials'), 'error');
+            this.showNotification('Invalid email or password', 'error');
         }
     }
 
@@ -166,7 +150,7 @@ class StudentDashboard {
         this.currentStudent = null;
         localStorage.removeItem('currentStudent');
         this.showLoginModal();
-        this.showNotification(this.i18n.getText('student.notifications.loggedOut'), 'info');
+        this.showNotification('You have been logged out', 'info');
         const paymentsSection = document.getElementById('paymentsSection');
         if (paymentsSection) paymentsSection.style.display = 'none';
     }
@@ -179,7 +163,7 @@ class StudentDashboard {
         const studentName = document.getElementById('studentName');
         
         if (welcomeName) welcomeName.textContent = this.currentStudent.name;
-        if (studentName) studentName.textContent = `${this.i18n.getText('student.header.welcomeStatic')}, ${this.currentStudent.name}`;
+        if (studentName) studentName.textContent = `Welcome, ${this.currentStudent.name}`;
 
         // Update progress information
         const classesTaken = document.getElementById('classesTaken');
@@ -295,87 +279,4 @@ window.addEventListener('resize', () => {
     // Any responsive adjustments can go here
 });
 
-// Lightweight i18n for the student page
-class StudentI18n {
-    constructor() {
-        this.currentLang = 'en';
-        this.translations = {};
-    }
-
-    async init() {
-        try {
-            const [enRes, esRes] = await Promise.all([
-                fetch('i18n/en.json'),
-                fetch('i18n/es.json')
-            ]);
-            const [en, es] = await Promise.all([enRes.json(), esRes.json()]);
-            this.translations = { en, es };
-            const preferred = localStorage.getItem('preferredLanguage') || 'en';
-            this.setLanguage(preferred);
-        } catch (e) {
-            console.error('i18n load failed', e);
-        }
-    }
-
-    setLanguage(lang) {
-        if (!this.translations[lang]) return;
-        this.currentLang = lang;
-        localStorage.setItem('preferredLanguage', lang);
-        this.updateContent();
-        document.documentElement.lang = lang;
-    }
-
-    getText(key) {
-        const keys = key.split('.');
-        let value = this.translations[this.currentLang];
-        for (const k of keys) {
-            if (value && Object.prototype.hasOwnProperty.call(value, k)) {
-                value = value[k];
-            } else {
-                return null; // keep existing content when missing
-            }
-        }
-        return value;
-    }
-
-    interpolate(key, params) {
-        let text = this.getText(key);
-        Object.keys(params || {}).forEach(p => {
-            text = text.replace(new RegExp(`\\{${p}\\}`, 'g'), params[p]);
-        });
-        return text;
-    }
-
-    updateContent() {
-        const elements = document.querySelectorAll('[data-i18n]');
-        elements.forEach(el => {
-            const key = el.getAttribute('data-i18n');
-            const translation = this.getText(key);
-            if (translation == null) return;
-            if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
-                el.placeholder = translation;
-            } else {
-                el.textContent = translation;
-            }
-        });
-        const titleTranslation = this.getText('title');
-        if (titleTranslation != null) {
-            document.title = titleTranslation;
-        }
-        // Special static welcome text baseline
-        const welcomeStatic = this.getText('student.header.welcomeStatic');
-        const studentName = document.getElementById('studentName');
-        if (studentName && studentName.textContent) {
-            const name = (localStorage.getItem('currentStudent') && JSON.parse(localStorage.getItem('currentStudent')).name) || 'Student';
-            studentName.textContent = `${welcomeStatic}, ${name}`;
-        }
-    }
-}
-
-// Apply saved language to toggle state
-StudentDashboard.prototype.applyPreferredLanguage = function() {
-    const saved = localStorage.getItem('preferredLanguage') || 'en';
-    document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
-    const btn = document.querySelector(`[data-lang="${saved}"]`);
-    if (btn) btn.classList.add('active');
-};
+// i18n removed; English-only site

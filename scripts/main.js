@@ -1,150 +1,11 @@
-// Internationalization (i18n) System
-class I18n {
-    constructor() {
-        this.currentLang = 'en';
-        this.translations = {};
-        this.init();
-    }
-
-    async init() {
-        try {
-            await this.loadTranslations();
-            this.updateContent();
-        } catch (error) {
-            console.error('Error initializing i18n:', error);
-            // Still try to update content with fallback translations
-            this.updateContent();
-        }
-    }
-
-    async loadTranslations() {
-        try {
-            console.log('Loading translations...');
-            
-            // Load English translations
-            const enResponse = await fetch('i18n/en.json');
-            console.log('English response status:', enResponse.status);
-            if (!enResponse.ok) {
-                throw new Error(`Failed to load English translations: ${enResponse.status} ${enResponse.statusText}`);
-            }
-            const enData = await enResponse.json();
-            console.log('English translations loaded successfully');
-            
-            // Load Spanish translations
-            const esResponse = await fetch('i18n/es.json');
-            console.log('Spanish response status:', esResponse.status);
-            if (!esResponse.ok) {
-                throw new Error(`Failed to load Spanish translations: ${esResponse.status} ${esResponse.statusText}`);
-            }
-            const esData = await esResponse.json();
-            console.log('Spanish translations loaded successfully');
-            
-            this.translations = {
-                en: enData,
-                es: esData
-            };
-            
-            console.log('All translations loaded:', this.translations);
-        } catch (error) {
-            console.error('Error loading translations:', error);
-            // Fallback to basic translations if JSON files can't be loaded
-            this.translations = {
-                en: {
-                    title: 'Narvaez Language School',
-                    schoolName: 'Narvaez Academy',
-                    nav: {
-                        home: 'Home',
-                        courses: 'Courses',
-                        courseDetails: 'Course Details',
-                        downloads: 'Downloads',
-                        materials: 'Materials',
-                        educationalMaterials: 'Educational Materials',
-                        about: 'About',
-                        teacher: 'Teacher',
-                        contact: 'Contact',
-                        studentLogin: 'Student Login'
-                    }
-                },
-                es: {
-                    title: 'Escuela de Idiomas Narvaez',
-                    schoolName: 'Academia Narvaez',
-                    nav: {
-                        home: 'Inicio',
-                        courses: 'Cursos',
-                        courseDetails: 'Detalles del Curso',
-                        downloads: 'Descargas',
-                        materials: 'Materiales',
-                        educationalMaterials: 'Materiales Educativos',
-                        about: 'Acerca de',
-                        teacher: 'Profesor',
-                        contact: 'Contacto',
-                        studentLogin: 'Inicio de Sesión'
-                    }
-                }
-            };
-        }
-    }
-
-    setLanguage(lang) {
-        this.currentLang = lang;
-        this.updateContent();
-        localStorage.setItem('preferredLanguage', lang);
-    }
-
-    getText(key) {
-        const keys = key.split('.');
-        let value = this.translations[this.currentLang];
-        
-        for (const k of keys) {
-            if (value && Object.prototype.hasOwnProperty.call(value, k)) {
-                value = value[k];
-            } else {
-                return null; // Do not override existing text if translation is missing
-            }
-        }
-        
-        return value;
-    }
-
-    updateContent() {
-        const elements = document.querySelectorAll('[data-i18n]');
-        
-        elements.forEach(element => {
-            const key = element.getAttribute('data-i18n');
-            const translation = this.getText(key);
-            
-            if (translation == null) return; // keep existing content
-
-            if (element.tagName === 'INPUT' || element.tagName === 'TEXTAREA') {
-                element.placeholder = translation;
-            } else if (element.tagName === 'OPTION') {
-                element.textContent = translation;
-            } else {
-                element.textContent = translation;
-            }
-        });
-
-        // Update document title
-        const titleTranslation = this.getText('title');
-        if (titleTranslation != null) {
-            document.title = titleTranslation;
-        }
-        
-        // Update HTML lang attribute
-        document.documentElement.lang = this.currentLang;
-    }
-}
-
 // Main Application Class
 class BilingualSchoolApp {
     constructor() {
-        this.i18n = new I18n();
         this.init();
     }
 
     init() {
         this.setupEventListeners();
-        this.loadPreferredLanguage();
         this.setupMobileNavigation();
         this.setupSmoothScrolling();
         this.setupFormHandling();
@@ -154,15 +15,6 @@ class BilingualSchoolApp {
     }
 
     setupEventListeners() {
-        // Language switcher
-        const langButtons = document.querySelectorAll('.lang-btn');
-        langButtons.forEach(btn => {
-            btn.addEventListener('click', (e) => {
-                const lang = e.target.getAttribute('data-lang');
-                this.switchLanguage(lang);
-            });
-        });
-
         // Hero buttons
         const startLearningBtn = document.querySelector('.btn-primary');
         if (startLearningBtn) {
@@ -188,26 +40,7 @@ class BilingualSchoolApp {
         });
     }
 
-    switchLanguage(lang) {
-        // Update active button
-        document.querySelectorAll('.lang-btn').forEach(btn => {
-            btn.classList.remove('active');
-        });
-        const activeBtn = document.querySelector(`[data-lang="${lang}"]`);
-        if (activeBtn) {
-            activeBtn.classList.add('active');
-        }
-
-        // Update content
-        this.i18n.setLanguage(lang);
-    }
-
-    loadPreferredLanguage() {
-        const savedLang = localStorage.getItem('preferredLanguage');
-        if (savedLang && this.i18n.translations[savedLang]) {
-            this.switchLanguage(savedLang);
-        }
-    }
+    // Language removed; site is English-only
 
     setupMobileNavigation() {
         const hamburger = document.querySelector('.hamburger');

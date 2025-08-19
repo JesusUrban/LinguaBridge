@@ -1,4 +1,4 @@
-# Student Login System - Narvaez Language School
+# Student Login System - LinguaBridge Language School
 
 ## Overview
 This system provides a complete student dashboard where students can log in, view their progress, join classes, and access study materials.
