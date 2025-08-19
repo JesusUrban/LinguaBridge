@@ -1,0 +1,61 @@
+{
+  "students": [
+    {
+      "id": "ST001",
+      "name": "María González",
+      "email": "maria.gonzalez@email.com",
+      "password": "password123",
+      "language": "Spanish",
+      "classesTaken": 12,
+      "totalClasses": 20,
+      "currentLevel": "Intermediate",
+      "classLink": "https://meet.google.com/abc-defg-hij",
+      "googleDocLink": "https://docs.google.com/document/d/1ABC123DEF456GHI789JKL012MNO345PQR678STU901VWX234YZA567BCD890EFG",
+      "lastLogin": "2024-01-15T10:30:00Z",
+      "progress": 60
+    },
+    {
+      "id": "ST002",
+      "name": "John Smith",
+      "email": "john.smith@email.com",
+      "password": "password123",
+      "language": "English",
+      "classesTaken": 8,
+      "totalClasses": 15,
+      "currentLevel": "Beginner",
+      "classLink": "https://meet.google.com/xyz-uvwx-yz",
+      "googleDocLink": "https://docs.google.com/document/d/2DEF456GHI789JKL012MNO345PQR678STU901VWX234YZA567BCD890EFG123HIJ",
+      "lastLogin": "2024-01-14T14:20:00Z",
+      "progress": 53
+    },
+    {
+      "id": "ST003",
+      "name": "Carlos Rodríguez",
+      "email": "carlos.rodriguez@email.com",
+      "password": "password123",
+      "language": "Spanish",
+      "classesTaken": 18,
+      "totalClasses": 25,
+      "currentLevel": "Advanced",
+      "classLink": "https://meet.google.com/mno-pqrs-tuv",
+      "googleDocLink": "https://docs.google.com/document/d/3GHI789JKL012MNO345PQR678STU901VWX234YZA567BCD890EFG123HIJ456KLM",
+      "lastLogin": "2024-01-15T09:15:00Z",
+      "progress": 72
+    },
+    {
+      "id": "ST004",
+      "name": "Emma Wilson",
+      "email": "emma.wilson@email.com",
+      "password": "password123",
+      "language": "English",
+      "classesTaken": 5,
+      "totalClasses": 12,
+      "currentLevel": "Beginner",
+      "classLink": "https://meet.google.com/wxy-zabc-def",
+      "googleDocLink": "https://docs.google.com/document/d/4JKL012MNO345PQR678STU901VWX234YZA567BCD890EFG123HIJ456KLM789NOP",
+      "lastLogin": "2024-01-13T16:45:00Z",
+      "progress": 42
+    }
+  ]
+}
+

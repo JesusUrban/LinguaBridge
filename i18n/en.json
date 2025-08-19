@@ -1,0 +1,391 @@
+{
+  "title": "Narvaez Language School",
+  "schoolName": "Narvaez Academy",
+  "nav": {
+    "home": "Home",
+    "courses": "Courses",
+    "educationalMaterials": "Educational Materials",
+    "courseDetails": "Course Details",
+    "downloads": "Downloads",
+    "materials": "Materials",
+    "about": "About",
+    "teacher": "Teacher",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Learn Languages, Connect Cultures",
+    "subtitle": "Master multiple languages with our innovative bilingual education approach. Join students from around the world in an immersive learning experience.",
+    "cta": {
+      "primary": "Start Learning",
+      "secondary": "Learn More"
+    }
+  },
+  "features": {
+    "title": "Why Choose Our School?",
+    "bilingual": {
+      "title": "Bilingual Immersion",
+      "description": "Learn languages through complete immersion in authentic cultural contexts."
+    },
+    "teachers": {
+      "title": "Expert Teachers",
+      "description": "Native speakers and certified educators with years of teaching experience."
+    },
+    "technology": {
+      "title": "Modern Technology",
+      "description": "Interactive learning platforms and digital resources for enhanced education."
+    },
+    "culture": {
+      "title": "Cultural Exchange",
+      "description": "Connect with students worldwide and experience diverse cultures firsthand."
+    }
+  },
+  "courses": {
+    "title": "Our Language Programs",
+    "enroll": "Enroll Now",
+    "spanish": {
+      "title": "Spanish",
+      "description": "Master Spanish through conversation, literature, and cultural activities.",
+      "feature1": "Beginner to Advanced levels",
+      "feature2": "Conversation practice",
+      "feature3": "Cultural workshops"
+    },
+    "english": {
+      "title": "English",
+      "description": "Master English through comprehensive language instruction and cultural immersion.",
+      "feature1": "All proficiency levels",
+      "feature2": "Grammar & pronunciation",
+      "feature3": "Business & academic English"
+    },
+    "french": {
+      "title": "French",
+      "description": "Learn French through immersive cultural experiences and structured language instruction.",
+      "feature1": "Beginner to Intermediate levels",
+      "feature2": "Cultural immersion",
+      "feature3": "Conversation practice"
+    }
+  },
+  "payment": {
+    "title": "Payment Methods",
+    "subtitle": "We accept various payment methods for your convenience",
+    "pichincha": {
+      "title": "Banco Pichincha",
+      "description": "Traditional bank transfer through Banco Pichincha"
+    },
+    "nequi": {
+      "title": "Nequi Colombia",
+      "description": "Digital wallet payments through Nequi Colombia"
+    },
+    "binance": {
+      "title": "Crypto with Binance",
+      "description": "Cryptocurrency payments through Binance platform"
+    }
+  },
+  "about": {
+    "title": "About Our School",
+    "description": "Founded with a vision to bridge cultures through language education, our bilingual school has been empowering students for over 15 years. We believe that language learning goes beyond grammar and vocabulary—it's about understanding people, cultures, and perspectives.",
+    "stats": {
+      "students": "Students",
+      "countries": "Countries",
+      "satisfaction": "Satisfaction"
+    }
+  },
+          "teacher": {
+            "title": "Meet Your Teacher",
+            "name": "Jesús Narváez",
+            "description": "I embody both an experienced developer and a competent English teacher, perfectly merging the realms of coding proficiency and educational enlightenment. With native Spanish fluency and high English proficiency, I bring a unique perspective to language instruction.",
+            "qualifications": {
+                "title": "Education & Certifications",
+                "cert1": {
+                    "title": "Bachelor's Degree in Computer Science",
+                    "description": "University of the People, California (2022 - Present). Strong foundation in computing and coding from circuit design to complex algorithms in Java, Python, and Assembly language."
+                },
+                "cert2": {
+                    "title": "Full Stack Web Development",
+                    "description": "Academlo Web Developer Full Stack (2024 - Present). Strong foundation in JavaScript/TypeScript, React, and Express frameworks for frontend and backend development."
+                },
+                "cert3": {
+                    "title": "High School Computer Science",
+                    "description": "UEIB-Rumipamba, La Joya de Los Sachas (2007-2021). Comprehensive foundation in computer science and technology."
+                }
+            },
+            "experience": {
+                "title": "Professional Experience",
+                "online": {
+                    "title": "Online Spanish/English Teacher",
+                    "description": "Alianza America - Taught intermediate and advanced level students through virtual platforms, specializing in both Spanish and English instruction."
+                },
+                "substitute": {
+                    "title": "Substitute Teacher",
+                    "description": "Ceila, Lago Agrio - Replaced absent teachers, graded assignments, and managed student records through Moodle, Drive, and Ministry of Education databases."
+                },
+                "developer": {
+                    "title": "Java Developer",
+                    "description": "Ekaz idiomas, Guayaquil - Developed desktop applications using programming languages, both independent and integrated with office software packages."
+                }
+            }
+        },
+  "contact": {
+    "title": "Get In Touch",
+            "address": {
+            "title": "Address",
+            "text": "Vía Lago Agrio – Coca, Km 19 vía Amazonas, Sexta línea."
+        },
+    "phone": {
+      "title": "Phone"
+    },
+    "email": {
+      "title": "Email"
+    },
+    "form": {
+              "name": "Full Name",
+        "email": "Email Address",
+        "subject": "Subject",
+        "message": "Message",
+        "submit": "Send Message"
+    }
+  },
+  "footer": {
+    "description": "Empowering students to become global citizens through language education and cultural understanding.",
+    "quickLinks": "Quick Links",
+    "educationalMaterials": "Educational Materials",
+    "languages": "Languages",
+    "social": "Follow Us",
+    "rights": "All rights reserved."
+  },
+  "courseDetails": {
+    "title": "Course Details",
+    "subtitle": "Explore our comprehensive language learning programs and curriculum",
+    "levels": {
+      "title": "Language Proficiency Levels",
+      "a1": {
+        "title": "Beginner",
+        "description": "Basic vocabulary and simple conversations",
+        "feature1": "Greetings and introductions",
+        "feature2": "Basic vocabulary (100-200 words)",
+        "feature3": "Simple present tense"
+      },
+      "a2": {
+        "title": "Elementary",
+        "description": "Everyday communication and basic grammar",
+        "feature1": "Daily routines and activities",
+        "feature2": "Past and future tenses",
+        "feature3": "Shopping and services"
+      },
+      "b1": {
+        "title": "Intermediate",
+        "description": "Confident communication and complex topics",
+        "feature1": "Work and education topics",
+        "feature2": "Conditional and perfect tenses",
+        "feature3": "Opinions and preferences"
+      },
+      "b2": {
+        "title": "Upper Intermediate",
+        "description": "Advanced communication and academic English",
+        "feature1": "Academic and professional contexts",
+        "feature2": "Complex grammar structures",
+        "feature3": "Debate and presentation skills"
+      }
+    },
+    "english": {
+      "title": "English Courses"
+    },
+    "spanish": {
+      "title": "Spanish Courses"
+    },
+    "french": {
+      "title": "French Courses"
+    },
+    "features": {
+      "title": "What's Included in Every Course",
+      "video": {
+        "title": "Interactive Video Lessons",
+        "description": "Engaging video content with native speakers and real-life scenarios"
+      },
+      "practice": {
+        "title": "Speaking Practice",
+        "description": "Regular conversation sessions with teachers and fellow students"
+      },
+      "materials": {
+        "title": "Learning Materials",
+        "description": "Comprehensive textbooks, workbooks, and digital resources"
+      },
+      "progress": {
+        "title": "Progress Tracking",
+        "description": "Monitor your learning progress with detailed assessments"
+      }
+    },
+    "enroll": "Enroll Now"
+  },
+  "downloads": {
+    "title": "Downloads",
+    "subtitle": "Essential tools and resources to enhance your language learning journey",
+    "apps": {
+      "title": "Language Learning Apps",
+      "translator": {
+        "title": "Language Translator",
+        "description": "Professional translation tool with pronunciation guides and offline capabilities"
+      },
+      "audio": {
+        "title": "Audio Learning",
+        "description": "Listen to native speakers and improve your pronunciation skills"
+      },
+      "reader": {
+        "title": "Language Reader",
+        "description": "Read stories and articles with built-in translation and vocabulary help"
+      },
+      "features": {
+        "offline": "Offline Mode",
+        "pronunciation": "Pronunciation",
+        "multiple": "Multiple Languages",
+        "native": "Native Speakers",
+        "slow": "Slow Speed",
+        "repeat": "Repeat Mode",
+        "stories": "Stories",
+        "vocabulary": "Vocabulary",
+        "levels": "Multiple Levels"
+      },
+      "download": "Download",
+      "play": "Play Audio"
+    },
+    "audio": {
+      "title": "Audio Learning Resources",
+      "currentTrack": "Select a track to begin",
+      "tracks": {
+        "title": "Available Tracks",
+        "greetings": "Basic Greetings",
+        "numbers": "Numbers 1-100",
+        "colors": "Colors and Shapes",
+        "family": "Family Members"
+      }
+    },
+    "materials": {
+      "title": "Study Materials",
+      "grammar": {
+        "title": "Grammar Guide",
+        "description": "Comprehensive grammar reference for all levels"
+      },
+      "vocabulary": {
+        "title": "Vocabulary Lists",
+        "description": "Organized vocabulary by themes and difficulty levels"
+      },
+      "exercises": {
+        "title": "Practice Exercises",
+        "description": "Interactive exercises with answer keys"
+      },
+      "presentations": {
+        "title": "Lesson Presentations",
+        "description": "Visual learning materials and slides"
+      },
+      "download": "Download PDF"
+    }
+  },
+  "materials": {
+    "title": "Learning Materials",
+    "subtitle": "Comprehensive resources to support your language learning journey",
+    "categories": {
+      "title": "Learning Resources by Category",
+      "basic": {
+        "title": "Basic Language Skills",
+        "phrases": {
+          "title": "Common Phrases",
+          "description": "Essential everyday expressions and greetings"
+        },
+        "countries": {
+          "title": "Countries & Nationalities",
+          "description": "Learn about different countries and their people"
+        },
+        "phonetics": {
+          "title": "Phonemic Chart",
+          "description": "Master English pronunciation with interactive sounds"
+        }
+      },
+      "numbers": {
+        "title": "Numbers and Counting",
+        "cardinal": {
+          "title": "Cardinal Numbers",
+          "description": "Learn to count from 1 to 100 and beyond"
+        },
+        "ordinal": {
+          "title": "Ordinal Numbers",
+          "description": "First, second, third - learn ordinal numbers"
+        },
+        "time": {
+          "title": "Telling Time",
+          "description": "Learn to read and express time in English"
+        }
+      },
+      "geography": {
+        "title": "Geography and World",
+        "continents": {
+          "title": "Continents",
+          "description": "Explore the seven continents of the world"
+        },
+        "fruits": {
+          "title": "Fruits",
+          "description": "Learn the names of various fruits"
+        },
+        "shapes": {
+          "title": "Shapes",
+          "description": "Geometric shapes and their properties"
+        }
+      },
+      "body": {
+        "title": "Body and Health",
+        "body": {
+          "title": "Body Parts",
+          "description": "Learn the names of body parts and organs"
+        },
+        "face": {
+          "title": "Parts of the Face",
+          "description": "Facial features and expressions"
+        },
+        "insects": {
+          "title": "Insects",
+          "description": "Common insects and their characteristics"
+        }
+      },
+      "animals": {
+        "title": "Animals and Nature",
+        "farm": {
+          "title": "Farm Animals",
+          "description": "Domestic animals found on farms"
+        },
+        "story": {
+          "title": "Beach Day Reunion",
+          "description": "An engaging story for language practice"
+        }
+      },
+      "fundamentals": {
+        "title": "Language Fundamentals",
+        "alphabet": {
+          "title": "The Alphabet",
+          "description": "Learn the English alphabet and pronunciation"
+        },
+        "punctuation": {
+          "title": "Punctuation Marks",
+          "description": "Essential punctuation and its usage"
+        }
+      }
+    },
+    "interactive": {
+      "title": "Interactive Learning Tools",
+      "games": {
+        "title": "Language Games",
+        "description": "Fun and engaging games to practice vocabulary and grammar"
+      },
+      "pronunciation": {
+        "title": "Pronunciation Practice",
+        "description": "Record and compare your pronunciation with native speakers"
+      },
+      "quizzes": {
+        "title": "Knowledge Quizzes",
+        "description": "Test your knowledge with interactive quizzes and assessments"
+      },
+      "play": "Play Now",
+      "start": "Start Practice",
+      "takeQuiz": "Take Quiz"
+    },
+    "learnMore": "Learn More",
+    "readStory": "Read Story"
+  }
+}

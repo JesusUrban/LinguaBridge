@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="materials.title">Learning Materials - Narvaez Language School</title>
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23667eea' rx='20'/><text x='50' y='65' font-family='Arial' font-size='60' text-anchor='middle' fill='white'>🎓</text></svg>">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span data-i18n="schoolName">Narvaez Academy</span>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html#home" class="nav-link" data-i18n="nav.home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#courses" class="nav-link" data-i18n="nav.courses">Courses</a>
+                    </li>
+                    <li class="nav-item dropdown active" data-dropdown="resources">
+                        <a href="#" class="nav-link dropdown-toggle" data-i18n="nav.educationalMaterials">Educational Materials</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="Course.html" target="_blank" data-i18n="nav.courseDetails">Course Details</a></li>
+                            <li><a href="Downloads.html" target="_blank" data-i18n="nav.downloads">Downloads</a></li>
+                            <li><a href="Material.html" class="active" data-i18n="nav.materials">Materials</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#about" class="nav-link" data-i18n="nav.about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#teacher" class="nav-link" data-i18n="nav.teacher">Teacher</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
+                    </li>
+                </ul>
+                <div class="nav-language">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="es">ES</button>
+                    <button class="lang-btn" data-lang="fr">FR</button>
+                </div>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title" data-i18n="materials.title">Learning Materials</h1>
+            <p class="page-subtitle" data-i18n="materials.subtitle">Comprehensive resources to support your language learning journey</p>
+        </div>
+    </section>
+
+    <!-- Materials Categories -->
+    <section class="materials-categories">
+        <div class="container">
+            <h2 class="section-title" data-i18n="materials.categories.title">Learning Resources by Category</h2>
+            
+            <!-- Basic Language Skills -->
+            <div class="category-section">
+                <h3 class="category-title" data-i18n="materials.categories.basic.title">Basic Language Skills</h3>
+                <div class="materials-grid">
+                    <div class="material-item">
+                        <div class="material-image">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <h4 data-i18n="materials.categories.basic.phrases.title">Common Phrases</h4>
+                        <p data-i18n="materials.categories.basic.phrases.description">Essential everyday expressions and greetings</p>
+                        <a href="https://www.fluentu.com/blog/english/common-english-phrases/" target="_blank" class="btn btn-outline">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span data-i18n="materials.learnMore">Learn More</span>
+                        </a>
+                    </div>
+
+                    <div class="material-item">
+                        <div class="material-image">
+                            <i class="fas fa-globe-americas"></i>
+                        </div>
+                        <h4 data-i18n="materials.categories.basic.countries.title">Countries & Nationalities</h4>
+                        <p data-i18n="materials.categories.basic.countries.description">Learn about different countries and their people</p>
+                        <a href="https://www.audioenglish.org/z/basic_countries_nationalities_pronunciation1.htm" target="_blank" class="btn btn-outline">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span data-i18n="materials.learnMore">Learn More</span>
+                        </a>
+                    </div>
+
+                    <div class="material-item">
+                        <div class="material-image">
+                            <i class="fas fa-volume-up"></i>
+                        </div>
+                        <h4 data-i18n="materials.categories.basic.phonetics.title">Phonemic Chart</h4>
+                        <p data-i18n="materials.categories.basic.phonetics.description">Master English pronunciation with interactive sounds</p>
+                        <a href="https://englishwithlucy.com/phonemic-chart/" target="_blank" class="btn btn-outline">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span data-i18n="materials.learnMore">Learn More</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Numbers and Counting -->
+            <div class="category-section">
+                <h3 class="category-title" data-i18n="materials.categories.numbers.title">Numbers and Counting</h3>
+                <div class="materials-grid">
+                    <div class="material-item">
+                        <div class="material-image">
+                            <i class="fas fa-sort-numeric-up"></i>
+                        </div>
+                        <h4 data-i18n="materials.categories.numbers.cardinal.title">Cardinal Numbers</h4>
+                        <p data-i18n="materials.categories.numbers.cardinal.description">Learn to count from 1 to 100 and beyond</p>
+                        <a href="https://www.languageguide.org/english/numbers/" target="_blank" class="btn btn-outline">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span data-i18n="materials.learnMore">Learn More</span>
+                        </a>
+                    </div>
+
+                    <div class="material-item">
+                        <div class="material-image">
+                            <i class="fas fa-sort-numeric-down"></i>
+                        </div>
+                        <h4 data-i18n="materials.categories.numbers.ordinal.title">Ordinal Numbers</h4>
+                        <p data-i18n="materials.categories.numbers.ordinal.description">First, second, third - learn ordinal numbers</p>
+                        <a href="https://www.languageguide.org/english/ordinal-numbers/" target="_blank" class="btn btn-outline">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span data-i18n="materials.learnMore">Learn More</span>
+                        </a>
+                    </div>
+
+                    <div class="material-item">
+                        <div class="material-image">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h4 data-i18n="materials.categories.numbers.time.title">Telling Time</h4>
+                        <p data-i18n="materials.categories.numbers.time.description">Learn to read and express time in English</p>
+                        <a href="https://www.languageguide.org/english/telling-time/" target="_blank" class="btn btn-outline">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span data-i18n="materials.learnMore">Learn More</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Geography and World -->
+            <div class="category-section">
+                <h3 class="category-title" data-i18n="materials.categories.geography.title">Geography and World</h3>
+                <div class="materials-grid">
+                    <div class="material-item">
+                        <div class="material-image">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h4 data-i18n="materials.categories.geography.continents.title">Continents</h4>
+                        <p data-i18n="materials.categories.geography.continents.description">Explore the seven continents of the world</p>
+                        <a href="https://www.languageguide.org/english/vocabulary/continents/" target="_blank" class="btn btn-outline">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span data-i18n="materials.learnMore">Learn More</span>
+                        </a>
+                    </div>
+
+                    <div class="material-item">
+                        <div class="material-image">
+                            <i class="fas fa-apple-alt"></i>
+                        </div>
+                        <h4 data-i18n="materials.categories.geography.fruits.title">Fruits</h4>
+                        <p data-i18n="materials.categories.geography.fruits.description">Learn the names of various fruits</p>
+                        <a href="https://www.languageguide.org/english/vocabulary/fruit/" target="_blank" class="btn btn-outline">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span data-i18n="materials.learnMore">Learn More</span>
+                        </a>
+                    </div>
+
+                    <div class="material-item">
+                        <div class="material-image">
+                            <i class="fas fa-shapes"></i>
+                        </div>
+                        <h4 data-i18n="materials.categories.geography.shapes.title">Shapes</h4>
+                        <p data-i18n="materials.categories.geography.shapes.description">Geometric shapes and their properties</p>
+                        <a href="https://www.languageguide.org/english/vocabulary/shapes" target="_blank" class="btn btn-outline">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span data-i18n="materials.learnMore">Learn More</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Body and Health -->
+            <div class="category-section">
+                <h3 class="category-title" data-i18n="materials.categories.body.title">Body and Health</h3>
+                <div class="materials-grid">
+                    <div class="material-item">
+                        <div class="material-image">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h4 data-i18n="materials.categories.body.body.title">Body Parts</h4>
+                        <p data-i18n="materials.categories.body.body.description">Learn the names of body parts and organs</p>
+                        <a href="https://www.languageguide.org/english/vocabulary/body/" target="_blank" class="btn btn-outline">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span data-i18n="materials.learnMore">Learn More</span>
+                        </a>
+                    </div>
+
+                    <div class="material-item">
+                        <div class="material-image">
+                            <i class="fas fa-smile"></i>
+                        </div>
+                        <h4 data-i18n="materials.categories.body.face.title">Parts of the Face</h4>
+                        <p data-i18n="materials.categories.body.face.description">Facial features and expressions</p>
+                        <a href="https://www.languageguide.org/english/vocabulary/face/" target="_blank" class="btn btn-outline">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span data-i18n="materials.learnMore">Learn More</span>
+                        </a>
+                    </div>
+
+                    <div class="material-item">
+                        <div class="material-image">
+                            <i class="fas fa-bug"></i>
+                        </div>
+                        <h4 data-i18n="materials.categories.body.insects.title">Insects</h4>
+                        <p data-i18n="materials.categories.body.insects.description">Common insects and their characteristics</p>
+                        <a href="https://www.languageguide.org/english/vocabulary/insects/" target="_blank" class="btn btn-outline">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span data-i18n="materials.learnMore">Learn More</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Animals and Nature -->
+            <div class="category-section">
+                <h3 class="category-title" data-i18n="materials.categories.animals.title">Animals and Nature</h3>
+                <div class="materials-grid">
+                    <div class="material-item">
+                        <div class="material-image">
+                            <i class="fas fa-cow"></i>
+                        </div>
+                        <h4 data-i18n="materials.categories.animals.farm.title">Farm Animals</h4>
+                        <p data-i18n="materials.categories.animals.farm.description">Domestic animals found on farms</p>
+                        <a href="https://www.languageguide.org/english/vocabulary/farm-animals/" target="_blank" class="btn btn-outline">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span data-i18n="materials.learnMore">Learn More</span>
+                        </a>
+                    </div>
+
+                    <div class="material-item">
+                        <div class="material-image">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                        <h4 data-i18n="materials.categories.animals.story.title">Beach Day Reunion</h4>
+                        <p data-i18n="materials.categories.animals.story.description">An engaging story for language practice</p>
+                        <a href="Story.html" target="_blank" class="btn btn-outline">
+                            <i class="fas fa-book"></i>
+                            <span data-i18n="materials.readStory">Read Story</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Language Fundamentals -->
+            <div class="category-section">
+                <h3 class="category-title" data-i18n="materials.categories.fundamentals.title">Language Fundamentals</h3>
+                <div class="materials-grid">
+                    <div class="material-item">
+                        <div class="material-image">
+                            <i class="fas fa-font"></i>
+                        </div>
+                        <h4 data-i18n="materials.categories.fundamentals.alphabet.title">The Alphabet</h4>
+                        <p data-i18n="materials.categories.fundamentals.alphabet.description">Learn the English alphabet and pronunciation</p>
+                        <a href="https://www.languageguide.org/english/alphabet/" target="_blank" class="btn btn-outline">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span data-i18n="materials.learnMore">Learn More</span>
+                        </a>
+                    </div>
+
+                    <div class="material-item">
+                        <div class="material-image">
+                            <i class="fas fa-question"></i>
+                        </div>
+                        <h4 data-i18n="materials.categories.fundamentals.punctuation.title">Punctuation Marks</h4>
+                        <p data-i18n="materials.categories.fundamentals.punctuation.description">Essential punctuation and its usage</p>
+                        <a href="https://www.languageguide.org/english/vocabulary/punctuation/" target="_blank" class="btn btn-outline">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span data-i18n="materials.learnMore">Learn More</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Learning Section -->
+    <section class="interactive-learning">
+        <div class="container">
+            <h2 class="section-title" data-i18n="materials.interactive.title">Interactive Learning Tools</h2>
+            <div class="interactive-grid">
+                <div class="interactive-card">
+                    <div class="interactive-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3 data-i18n="materials.interactive.games.title">Language Games</h3>
+                    <p data-i18n="materials.interactive.games.description">Fun and engaging games to practice vocabulary and grammar</p>
+                    <button class="btn btn-primary">
+                        <i class="fas fa-play"></i>
+                        <span data-i18n="materials.interactive.play">Play Now</span>
+                    </button>
+                </div>
+
+                <div class="interactive-card">
+                    <div class="interactive-icon">
+                        <i class="fas fa-microphone"></i>
+                    </div>
+                    <h3 data-i18n="materials.interactive.pronunciation.title">Pronunciation Practice</h3>
+                    <p data-i18n="materials.interactive.pronunciation.description">Record and compare your pronunciation with native speakers</p>
+                    <button class="btn btn-primary">
+                        <i class="fas fa-microphone"></i>
+                        <span data-i18n="materials.interactive.start">Start Practice</span>
+                    </button>
+                </div>
+
+                <div class="interactive-card">
+                    <div class="interactive-icon">
+                        <i class="fas fa-quiz"></i>
+                    </div>
+                    <h3 data-i18n="materials.interactive.quizzes.title">Knowledge Quizzes</h3>
+                    <p data-i18n="materials.interactive.quizzes.description">Test your knowledge with interactive quizzes and assessments</p>
+                    <button class="btn btn-primary">
+                        <i class="fas fa-question-circle"></i>
+                        <span data-i18n="materials.interactive.takeQuiz">Take Quiz</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span data-i18n="schoolName">Narvaez Academy</span>
+                    </div>
+                    <p data-i18n="footer.description">Empowering students to become global citizens through language education and cultural understanding.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer.quickLinks">Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html#home" data-i18n="nav.home">Home</a></li>
+                        <li><a href="index.html#courses" data-i18n="nav.courses">Courses</a></li>
+                        <li><a href="Course.html" data-i18n="nav.courseDetails">Course Details</a></li>
+                        <li><a href="Downloads.html" data-i18n="nav.downloads">Downloads</a></li>
+                        <li><a href="Material.html" data-i18n="nav.materials">Materials</a></li>
+                        <li><a href="index.html#about" data-i18n="nav.about">About</a></li>
+                        <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer.languages">Languages</h4>
+                    <ul>
+                        <li><a href="#" data-i18n="courses.spanish.title">Spanish</a></li>
+                        <li><a href="#" data-i18n="courses.english.title">English</a></li>
+                        <li><a href="#" data-i18n="courses.french.title">French</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer.social">Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Narvaez Academy. <span data-i18n="footer.rights">All rights reserved.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>

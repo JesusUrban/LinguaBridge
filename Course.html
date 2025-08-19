@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="courseDetails.title">Course Details - Narvaez Language School</title>
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23667eea' rx='20'/><text x='50' y='65' font-family='Arial' font-size='60' text-anchor='middle' fill='white'>🎓</text></svg>">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span data-i18n="schoolName">Narvaez Academy</span>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html#home" class="nav-link" data-i18n="nav.home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#courses" class="nav-link" data-i18n="nav.courses">Courses</a>
+                    </li>
+                    <li class="nav-item dropdown active" data-dropdown="resources">
+                        <a href="#" class="nav-link dropdown-toggle" data-i18n="nav.educationalMaterials">Educational Materials</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="Course.html" class="active" data-i18n="nav.courseDetails">Course Details</a></li>
+                            <li><a href="Downloads.html" target="_blank" data-i18n="nav.downloads">Downloads</a></li>
+                            <li><a href="Material.html" target="_blank" data-i18n="nav.materials">Materials</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#about" class="nav-link" data-i18n="nav.about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#teacher" class="nav-link" data-i18n="nav.teacher">Teacher</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
+                    </li>
+                </ul>
+                <div class="nav-language">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="es">ES</button>
+                    <button class="lang-btn" data-lang="fr">FR</button>
+                </div>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title" data-i18n="courseDetails.title">Course Details</h1>
+            <p class="page-subtitle" data-i18n="courseDetails.subtitle">Explore our comprehensive language learning programs and curriculum</p>
+        </div>
+    </section>
+
+    <!-- Course Levels Section -->
+    <section class="course-levels">
+        <div class="container">
+            <h2 class="section-title" data-i18n="courseDetails.levels.title">Language Proficiency Levels</h2>
+            
+            <!-- English Courses -->
+            <div class="language-section">
+                <div class="language-header">
+                    <div class="language-flag">🇺🇸</div>
+                    <h3 data-i18n="courseDetails.english.title">English Courses</h3>
+                </div>
+                <div class="levels-grid">
+                    <div class="level-card">
+                        <div class="level-badge a1">A1</div>
+                        <h4 data-i18n="courseDetails.levels.a1.title">Beginner</h4>
+                        <p data-i18n="courseDetails.levels.a1.description">Basic vocabulary and simple conversations</p>
+                        <ul class="level-features">
+                            <li data-i18n="courseDetails.levels.a1.feature1">Greetings and introductions</li>
+                            <li data-i18n="courseDetails.levels.a1.feature2">Basic vocabulary (100-200 words)</li>
+                            <li data-i18n="courseDetails.levels.a1.feature3">Simple present tense</li>
+                        </ul>
+                        <button class="btn btn-outline" data-i18n="courseDetails.enroll">Enroll Now</button>
+                    </div>
+                    
+                    <div class="level-card">
+                        <div class="level-badge a2">A2</div>
+                        <h4 data-i18n="courseDetails.levels.a2.title">Elementary</h4>
+                        <p data-i18n="courseDetails.levels.a2.description">Everyday communication and basic grammar</p>
+                        <ul class="level-features">
+                            <li data-i18n="courseDetails.levels.a2.feature1">Daily routines and activities</li>
+                            <li data-i18n="courseDetails.levels.a2.feature2">Past and future tenses</li>
+                            <li data-i18n="courseDetails.levels.a2.feature3">Shopping and services</li>
+                        </ul>
+                        <button class="btn btn-outline" data-i18n="courseDetails.enroll">Enroll Now</button>
+                    </div>
+                    
+                    <div class="level-card">
+                        <div class="level-badge b1">B1</div>
+                        <h4 data-i18n="courseDetails.levels.b1.title">Intermediate</h4>
+                        <p data-i18n="courseDetails.levels.b1.description">Confident communication and complex topics</p>
+                        <ul class="level-features">
+                            <li data-i18n="courseDetails.levels.b1.feature1">Work and education topics</li>
+                            <li data-i18n="courseDetails.levels.b1.feature2">Conditional and perfect tenses</li>
+                            <li data-i18n="courseDetails.levels.b1.feature3">Opinions and preferences</li>
+                        </ul>
+                        <button class="btn btn-outline" data-i18n="courseDetails.enroll">Enroll Now</button>
+                    </div>
+                    
+                    <div class="level-card">
+                        <div class="level-badge b2">B2</div>
+                        <h4 data-i18n="courseDetails.levels.b2.title">Upper Intermediate</h4>
+                        <p data-i18n="courseDetails.levels.b2.description">Advanced communication and academic English</p>
+                        <ul class="level-features">
+                            <li data-i18n="courseDetails.levels.b2.feature1">Academic and professional contexts</li>
+                            <li data-i18n="courseDetails.levels.b2.feature2">Complex grammar structures</li>
+                            <li data-i18n="courseDetails.levels.b2.feature3">Debate and presentation skills</li>
+                        </ul>
+                        <button class="btn btn-outline" data-i18n="courseDetails.enroll">Enroll Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Spanish Courses -->
+            <div class="language-section">
+                <div class="language-header">
+                    <div class="language-flag">🇪🇸</div>
+                    <h3 data-i18n="courseDetails.spanish.title">Spanish Courses</h3>
+                </div>
+                <div class="levels-grid">
+                    <div class="level-card">
+                        <div class="level-badge a1">A1</div>
+                        <h4 data-i18n="courseDetails.levels.a1.title">Principiante</h4>
+                        <p data-i18n="courseDetails.levels.a1.description">Vocabulario básico y conversaciones simples</p>
+                        <ul class="level-features">
+                            <li data-i18n="courseDetails.levels.a1.feature1">Saludos e introducciones</li>
+                            <li data-i18n="courseDetails.levels.a1.feature2">Vocabulario básico (100-200 palabras)</li>
+                            <li data-i18n="courseDetails.levels.a1.feature3">Presente simple</li>
+                        </ul>
+                        <button class="btn btn-outline" data-i18n="courseDetails.enroll">Inscribirse</button>
+                    </div>
+                    
+                    <div class="level-card">
+                        <div class="level-badge a2">A2</div>
+                        <h4 data-i18n="courseDetails.levels.a2.title">Elemental</h4>
+                        <p data-i18n="courseDetails.levels.a2.description">Comunicación cotidiana y gramática básica</p>
+                        <ul class="level-features">
+                            <li data-i18n="courseDetails.levels.a2.feature1">Rutinas diarias y actividades</li>
+                            <li data-i18n="courseDetails.levels.a2.feature2">Tiempos pasados y futuros</li>
+                            <li data-i18n="courseDetails.levels.a2.feature3">Compras y servicios</li>
+                        </ul>
+                        <button class="btn btn-outline" data-i18n="courseDetails.enroll">Inscribirse</button>
+                    </div>
+                    
+                    <div class="level-card">
+                        <div class="level-badge b1">B1</div>
+                        <h4 data-i18n="courseDetails.levels.b1.title">Intermedio</h4>
+                        <p data-i18n="courseDetails.levels.b1.description">Comunicación confiada y temas complejos</p>
+                        <ul class="level-features">
+                            <li data-i18n="courseDetails.levels.b1.feature1">Temas de trabajo y educación</li>
+                            <li data-i18n="courseDetails.levels.b1.feature2">Condicionales y tiempos perfectos</li>
+                            <li data-i18n="courseDetails.levels.b1.feature3">Opiniones y preferencias</li>
+                        </ul>
+                        <button class="btn btn-outline" data-i18n="courseDetails.enroll">Inscribirse</button>
+                    </div>
+                    
+                    <div class="level-card">
+                        <div class="level-badge b2">B2</div>
+                        <h4 data-i18n="courseDetails.levels.b2.title">Intermedio Alto</h4>
+                        <p data-i18n="courseDetails.levels.b2.description">Comunicación avanzada y español académico</p>
+                        <ul class="level-features">
+                            <li data-i18n="courseDetails.levels.b2.feature1">Contextos académicos y profesionales</li>
+                            <li data-i18n="courseDetails.levels.b2.feature2">Estructuras gramaticales complejas</li>
+                            <li data-i18n="courseDetails.levels.b2.feature3">Habilidades de debate y presentación</li>
+                        </ul>
+                        <button class="btn btn-outline" data-i18n="courseDetails.enroll">Inscribirse</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- French Courses -->
+            <div class="language-section">
+                <div class="language-header">
+                    <div class="language-flag">🇫🇷</div>
+                    <h3 data-i18n="courseDetails.french.title">French Courses</h3>
+                </div>
+                <div class="levels-grid">
+                    <div class="level-card">
+                        <div class="level-badge a1">A1</div>
+                        <h4 data-i18n="courseDetails.levels.a1.title">Débutant</h4>
+                        <p data-i18n="courseDetails.levels.a1.description">Vocabulaire de base et conversations simples</p>
+                        <ul class="level-features">
+                            <li data-i18n="courseDetails.levels.a1.feature1">Salutations et présentations</li>
+                            <li data-i18n="courseDetails.levels.a1.feature2">Vocabulaire de base (100-200 mots)</li>
+                            <li data-i18n="courseDetails.levels.a1.feature3">Présent simple</li>
+                        </ul>
+                        <button class="btn btn-outline" data-i18n="courseDetails.enroll">S'inscrire</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Features Section -->
+    <section class="course-features">
+        <div class="container">
+            <h2 class="section-title" data-i18n="courseDetails.features.title">What's Included in Every Course</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3 data-i18n="courseDetails.features.video.title">Interactive Video Lessons</h3>
+                    <p data-i18n="courseDetails.features.video.description">Engaging video content with native speakers and real-life scenarios</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 data-i18n="courseDetails.features.practice.title">Speaking Practice</h3>
+                    <p data-i18n="courseDetails.features.practice.description">Regular conversation sessions with teachers and fellow students</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3 data-i18n="courseDetails.features.materials.title">Learning Materials</h3>
+                    <p data-i18n="courseDetails.features.materials.description">Comprehensive textbooks, workbooks, and digital resources</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 data-i18n="courseDetails.features.progress.title">Progress Tracking</h3>
+                    <p data-i18n="courseDetails.features.progress.description">Monitor your learning progress with detailed assessments</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span data-i18n="schoolName">Narvaez Academy</span>
+                    </div>
+                    <p data-i18n="footer.description">Empowering students to become global citizens through language education and cultural understanding.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer.quickLinks">Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html#home" data-i18n="nav.home">Home</a></li>
+                        <li><a href="index.html#courses" data-i18n="nav.courses">Courses</a></li>
+                        <li><a href="Course.html" data-i18n="nav.courseDetails">Course Details</a></li>
+                        <li><a href="Downloads.html" data-i18n="nav.downloads">Downloads</a></li>
+                        <li><a href="Material.html" data-i18n="nav.materials">Materials</a></li>
+                        <li><a href="index.html#about" data-i18n="nav.about">About</a></li>
+                        <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer.languages">Languages</h4>
+                    <ul>
+                        <li><a href="#" data-i18n="courses.spanish.title">Spanish</a></li>
+                        <li><a href="#" data-i18n="courses.english.title">English</a></li>
+                        <li><a href="#" data-i18n="courses.french.title">French</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer.social">Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Narvaez Academy. <span data-i18n="footer.rights">All rights reserved.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="downloads.title">Downloads - Narvaez Language School</title>
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23667eea' rx='20'/><text x='50' y='65' font-family='Arial' font-size='60' text-anchor='middle' fill='white'>🎓</text></svg>">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span data-i18n="schoolName">Narvaez Academy</span>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html#home" class="nav-link" data-i18n="nav.home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#courses" class="nav-link" data-i18n="nav.courses">Courses</a>
+                    </li>
+                    <li class="nav-item dropdown active" data-dropdown="resources">
+                        <a href="#" class="nav-link dropdown-toggle" data-i18n="nav.educationalMaterials">Educational Materials</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="Course.html" target="_blank" data-i18n="nav.courseDetails">Course Details</a></li>
+                            <li><a href="Downloads.html" class="active" data-i18n="nav.downloads">Downloads</a></li>
+                            <li><a href="Material.html" target="_blank" data-i18n="nav.materials">Materials</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#about" class="nav-link" data-i18n="nav.about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#teacher" class="nav-link" data-i18n="nav.teacher">Teacher</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
+                    </li>
+                </ul>
+                <div class="nav-language">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="es">ES</button>
+                    <button class="lang-btn" data-lang="fr">FR</button>
+                </div>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title" data-i18n="downloads.title">Downloads</h1>
+            <p class="page-subtitle" data-i18n="downloads.subtitle">Essential tools and resources to enhance your language learning journey</p>
+        </div>
+    </section>
+
+    <!-- Apps Section -->
+    <section class="downloads-apps">
+        <div class="container">
+            <h2 class="section-title" data-i18n="downloads.apps.title">Language Learning Apps</h2>
+            <div class="apps-grid">
+                <div class="app-card">
+                    <div class="app-icon">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <h3 data-i18n="downloads.apps.translator.title">Language Translator</h3>
+                    <p data-i18n="downloads.apps.translator.description">Professional translation tool with pronunciation guides and offline capabilities</p>
+                    <div class="app-features">
+                        <span class="feature-tag" data-i18n="downloads.apps.features.offline">Offline Mode</span>
+                        <span class="feature-tag" data-i18n="downloads.apps.features.pronunciation">Pronunciation</span>
+                        <span class="feature-tag" data-i18n="downloads.apps.features.multiple">Multiple Languages</span>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.bravolang.dictionary.spanish&hl=en&gl=US" target="_blank" class="btn btn-primary">
+                        <i class="fab fa-google-play"></i>
+                        <span data-i18n="downloads.apps.download">Download</span>
+                    </a>
+                </div>
+
+                <div class="app-card">
+                    <div class="app-icon">
+                        <i class="fas fa-headphones"></i>
+                    </div>
+                    <h3 data-i18n="downloads.apps.audio.title">Audio Learning</h3>
+                    <p data-i18n="downloads.apps.audio.description">Listen to native speakers and improve your pronunciation skills</p>
+                    <div class="app-features">
+                        <span class="feature-tag" data-i18n="downloads.apps.features.native">Native Speakers</span>
+                        <span class="feature-tag" data-i18n="downloads.apps.features.slow">Slow Speed</span>
+                        <span class="feature-tag" data-i18n="downloads.apps.features.repeat">Repeat Mode</span>
+                    </div>
+                    <button class="btn btn-primary" id="audioBtn">
+                        <i class="fas fa-play"></i>
+                        <span data-i18n="downloads.apps.play">Play Audio</span>
+                    </button>
+                </div>
+
+                <div class="app-card">
+                    <div class="app-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3 data-i18n="downloads.apps.reader.title">Language Reader</h3>
+                    <p data-i18n="downloads.apps.reader.description">Read stories and articles with built-in translation and vocabulary help</p>
+                    <div class="app-features">
+                        <span class="feature-tag" data-i18n="downloads.apps.features.stories">Stories</span>
+                        <span class="feature-tag" data-i18n="downloads.apps.features.vocabulary">Vocabulary</span>
+                        <span class="feature-tag" data-i18n="downloads.apps.features.levels">Multiple Levels</span>
+                    </div>
+                    <button class="btn btn-primary">
+                        <i class="fas fa-download"></i>
+                        <span data-i18n="downloads.apps.download">Download</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Audio Player Section -->
+    <section class="audio-player-section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="downloads.audio.title">Audio Learning Resources</h2>
+            <div class="audio-content">
+                <div class="audio-player">
+                    <div class="player-controls">
+                        <button class="control-btn" id="prevBtn">
+                            <i class="fas fa-step-backward"></i>
+                        </button>
+                        <button class="control-btn play-btn" id="playPauseBtn">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <button class="control-btn" id="nextBtn">
+                            <i class="fas fa-step-forward"></i>
+                        </button>
+                    </div>
+                    <div class="player-info">
+                        <h4 id="currentTrack" data-i18n="downloads.audio.currentTrack">Select a track to begin</h4>
+                        <p id="currentTime">00:00 / 00:00</p>
+                    </div>
+                    <div class="volume-control">
+                        <i class="fas fa-volume-up"></i>
+                        <input type="range" id="volumeSlider" min="0" max="100" value="70">
+                    </div>
+                </div>
+                
+                <div class="audio-tracks">
+                    <h3 data-i18n="downloads.audio.tracks.title">Available Tracks</h3>
+                    <div class="track-list">
+                        <div class="track-item" data-track="basic-greetings">
+                            <i class="fas fa-play"></i>
+                            <span data-i18n="downloads.audio.tracks.greetings">Basic Greetings</span>
+                            <span class="track-duration">2:30</span>
+                        </div>
+                        <div class="track-item" data-track="numbers">
+                            <i class="fas fa-play"></i>
+                            <span data-i18n="downloads.audio.tracks.numbers">Numbers 1-100</span>
+                            <span class="track-duration">3:15</span>
+                        </div>
+                        <div class="track-item" data-track="colors">
+                            <i class="fas fa-play"></i>
+                            <span data-i18n="downloads.audio.tracks.colors">Colors and Shapes</span>
+                            <span class="track-duration">2:45</span>
+                        </div>
+                        <div class="track-item" data-track="family">
+                            <i class="fas fa-play"></i>
+                            <span data-i18n="downloads.audio.tracks.family">Family Members</span>
+                            <span class="track-duration">3:00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Study Materials Section -->
+    <section class="study-materials">
+        <div class="container">
+            <h2 class="section-title" data-i18n="downloads.materials.title">Study Materials</h2>
+            <div class="materials-grid">
+                <div class="material-card">
+                    <div class="material-icon">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                    <h3 data-i18n="downloads.materials.grammar.title">Grammar Guide</h3>
+                    <p data-i18n="downloads.materials.grammar.description">Comprehensive grammar reference for all levels</p>
+                    <button class="btn btn-outline">
+                        <i class="fas fa-download"></i>
+                        <span data-i18n="downloads.materials.download">Download PDF</span>
+                    </button>
+                </div>
+
+                <div class="material-card">
+                    <div class="material-icon">
+                        <i class="fas fa-file-word"></i>
+                    </div>
+                    <h3 data-i18n="downloads.materials.vocabulary.title">Vocabulary Lists</h3>
+                    <p data-i18n="downloads.materials.vocabulary.description">Organized vocabulary by themes and difficulty levels</p>
+                    <button class="btn btn-outline">
+                        <i class="fas fa-download"></i>
+                        <span data-i18n="downloads.materials.download">Download DOC</span>
+                    </button>
+                </div>
+
+                <div class="material-card">
+                    <div class="material-icon">
+                        <i class="fas fa-file-excel"></i>
+                    </div>
+                    <h3 data-i18n="downloads.materials.exercises.title">Practice Exercises</h3>
+                    <p data-i18n="downloads.materials.exercises.description">Interactive exercises with answer keys</p>
+                    <button class="btn btn-outline">
+                        <i class="fas fa-download"></i>
+                        <span data-i18n="downloads.materials.download">Download XLS</span>
+                    </button>
+                </div>
+
+                <div class="material-card">
+                    <div class="material-icon">
+                        <i class="fas fa-file-powerpoint"></i>
+                    </div>
+                    <h3 data-i18n="downloads.materials.presentations.title">Lesson Presentations</h3>
+                    <p data-i18n="downloads.materials.presentations.description">Visual learning materials and slides</p>
+                    <button class="btn btn-outline">
+                        <i class="fas fa-download"></i>
+                        <span data-i18n="downloads.materials.download">Download PPT</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span data-i18n="schoolName">Narvaez Academy</span>
+                    </div>
+                    <p data-i18n="footer.description">Empowering students to become global citizens through language education and cultural understanding.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer.quickLinks">Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html#home" data-i18n="nav.home">Home</a></li>
+                        <li><a href="index.html#courses" data-i18n="nav.courses">Courses</a></li>
+                        <li><a href="Course.html" data-i18n="nav.courseDetails">Course Details</a></li>
+                        <li><a href="Downloads.html" data-i18n="nav.downloads">Downloads</a></li>
+                        <li><a href="Material.html" data-i18n="nav.materials">Materials</a></li>
+                        <li><a href="index.html#about" data-i18n="nav.about">About</a></li>
+                        <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer.languages">Languages</h4>
+                    <ul>
+                        <li><a href="#" data-i18n="courses.spanish.title">Spanish</a></li>
+                        <li><a href="#" data-i18n="courses.english.title">English</a></li>
+                        <li><a href="#" data-i18n="courses.french.title">French</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer.social">Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Narvaez Academy. <span data-i18n="footer.rights">All rights reserved.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>
