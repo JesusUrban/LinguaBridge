@@ -172,8 +172,13 @@
                     <li class="nav-item">
                         <a href="#home" class="nav-link" data-i18n="nav.home">Home</a>
                     </li>
-                    <li class="nav-item">
-                        <a href="#courses" class="nav-link" data-i18n="nav.courses">Courses</a>
+                    <li class="nav-item dropdown" data-dropdown="courses">
+                        <a href="#" class="nav-link dropdown-toggle" data-i18n="nav.courses">Courses</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="Course.html" target="_blank" data-i18n="nav.courseDetails">Course Details</a></li>
+                            <li><a href="Downloads.html" target="_blank" data-i18n="nav.downloads">Downloads</a></li>
+                            <li><a href="Material.html" target="_blank" data-i18n="nav.materials">Materials</a></li>
+                        </ul>
                     </li>
                     <li class="nav-item">
                         <a href="#about" class="nav-link" data-i18n="nav.about">About</a>
@@ -189,7 +194,12 @@
                 <div class="nav-language">
                     <button class="lang-btn active" data-lang="en">EN</button>
                     <button class="lang-btn" data-lang="es">ES</button>
-                    <button class="lang-btn" data-lang="fr">FR</button>
+                </div>
+                <div class="nav-right">
+                    <a href="student.html" class="student-login-btn" target="_blank">
+                        <i class="fas fa-user-graduate"></i>
+                        <span data-i18n="nav.studentLogin">Student Login</span>
+                    </a>
                 </div>
                 <div class="hamburger">
                     <span class="bar"></span>
@@ -368,7 +378,36 @@
         </div>
     </section>
 
-
+    <!-- Payment Methods Section -->
+    <section class="payment-methods">
+        <div class="container">
+            <h2 class="section-title" data-i18n="payment.title">Payment Methods</h2>
+            <p class="section-subtitle" data-i18n="payment.subtitle">We accept various payment methods for your convenience</p>
+            <div class="payment-grid">
+                <div class="payment-card">
+                    <div class="payment-logo">
+                        <img src="images/pichincha.png" alt="Banco Pichincha" class="payment-image">
+                    </div>
+                    <h3 data-i18n="payment.pichincha.title">Banco Pichincha</h3>
+                    <p data-i18n="payment.pichincha.description">Traditional bank transfer through Banco Pichincha</p>
+                </div>
+                <div class="payment-card">
+                    <div class="payment-logo">
+                        <img src="images/nequi.webp" alt="Nequi Colombia" class="payment-image">
+                    </div>
+                    <h3 data-i18n="payment.nequi.title">Nequi Colombia</h3>
+                    <p data-i18n="payment.nequi.description">Digital wallet payments through Nequi Colombia</p>
+                </div>
+                <div class="payment-card">
+                    <div class="payment-logo">
+                        <img src="images/binance.png" alt="Binance Crypto" class="payment-image">
+                    </div>
+                    <h3 data-i18n="payment.binance.title">Crypto with Binance</h3>
+                    <p data-i18n="payment.binance.description">Cryptocurrency payments through Binance platform</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <!-- Contact Section -->
     <section id="contact" class="contact">
@@ -451,8 +490,7 @@
                     <h4 data-i18n="footer.languages">Languages</h4>
                     <ul>
                         <li><a href="#" data-i18n="courses.spanish.title">Spanish</a></li>
-                        <li><a href="#" data-i18n="courses.french.title">French</a></li>
-                        <li><a href="#" data-i18n="courses.german.title">German</a></li>
+                        <li><a href="#" data-i18n="courses.english.title">English</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">

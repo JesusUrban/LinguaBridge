@@ -1,17 +1,18 @@
 {
   "title": "Escuela de Idiomas Narvaez",
   "schoolName": "Academia Narvaez",
-  "nav": {
-    "home": "Inicio",
-    "courses": "Cursos",
-    "educationalMaterials": "Materiales Educativos",
-    "courseDetails": "Detalles del Curso",
-    "downloads": "Descargas",
-    "materials": "Materiales",
-    "about": "Acerca de",
-    "teacher": "Profesor",
-    "contact": "Contacto"
-  },
+      "nav": {
+      "home": "Inicio",
+      "courses": "Cursos",
+      "courseDetails": "Detalles del Curso",
+      "downloads": "Descargas",
+      "materials": "Materiales",
+      "educationalMaterials": "Materiales Educativos",
+      "about": "Acerca de",
+      "teacher": "Profesor",
+      "contact": "Contacto",
+      "studentLogin": "Inicio de Sesión"
+    },
   "hero": {
     "title": "Aprende Idiomas, Conecta Culturas",
     "subtitle": "Domina múltiples idiomas con nuestro enfoque educativo bilingüe innovador. Únete a estudiantes de todo el mundo en una experiencia de aprendizaje inmersiva.",
@@ -151,6 +152,75 @@
     "languages": "Idiomas",
     "social": "Síguenos",
     "rights": "Todos los derechos reservados."
+  },
+  "student": {
+    "header": {
+      "welcome": "Bienvenido, Estudiante",
+      "welcomeStatic": "Bienvenido",
+      "logout": "Cerrar sesión"
+    },
+    "welcome": {
+      "greeting": "Hola",
+      "subtitle": "¿Listo para continuar tu increíble aventura de idiomas?",
+      "encouragement": "¡Lo estás haciendo fantástico! Sigamos aprendiendo juntos."
+    },
+    "progress": {
+      "title": "Tu Progreso",
+      "classesCompleted": "Clases Completadas",
+      "currentLevel": "Nivel Actual",
+      "levelDescription": "¡Sigue con el gran trabajo!",
+      "firstLogin": "Primer Inicio de Sesión",
+      "loginDescription": "¡Bienvenido a nuestra comunidad!"
+    },
+    "actions": {
+      "title": "Acciones Rápidas",
+      "joinClass": {
+        "title": "Unirse a la Clase",
+        "description": "Haz clic para entrar a tu próxima sesión de clase",
+        "button": "Entrar a la Clase"
+      },
+      "materials": {
+        "title": "Materiales de Estudio",
+        "description": "Accede a tu documento compartido de Google con materiales de lección",
+        "button": "Abrir Documento"
+      }
+    },
+    "login": {
+      "title": "Inicio de Sesión de Estudiante",
+      "email": "Correo",
+      "password": "Contraseña",
+      "submit": "Iniciar Sesión"
+    },
+    "notifications": {
+      "fillAll": "Por favor completa todos los campos",
+      "invalidCredentials": "Correo o contraseña inválidos",
+      "loggedOut": "Has cerrado sesión",
+      "welcomeBack": "¡Bienvenido de nuevo, {name}!"
+    }
+  },
+  "payment": {
+    "title": "Métodos de Pago",
+    "subtitle": "Aceptamos varios métodos de pago para tu conveniencia",
+    "labels": {
+      "accountName": "Nombre de la Cuenta",
+      "accountNumber": "Número de Cuenta",
+      "id": "Cédula/Pasaporte",
+      "note": "Nota",
+      "phone": "Teléfono",
+      "wallet": "Billetera"
+    },
+    "pichincha": {
+      "title": "Banco Pichincha",
+      "description": "Transferencia bancaria tradicional a través de Banco Pichincha"
+    },
+    "nequi": {
+      "title": "Nequi Colombia",
+      "description": "Pagos a través de billetera digital Nequi Colombia"
+    },
+    "binance": {
+      "title": "Cripto con Binance",
+      "description": "Pagos en criptomonedas a través de la plataforma Binance"
+    }
   },
   "courseDetails": {
     "title": "Detalles del Curso",

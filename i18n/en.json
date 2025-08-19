@@ -1,17 +1,18 @@
 {
   "title": "Narvaez Language School",
   "schoolName": "Narvaez Academy",
-  "nav": {
-    "home": "Home",
-    "courses": "Courses",
-    "educationalMaterials": "Educational Materials",
-    "courseDetails": "Course Details",
-    "downloads": "Downloads",
-    "materials": "Materials",
-    "about": "About",
-    "teacher": "Teacher",
-    "contact": "Contact"
-  },
+      "nav": {
+      "home": "Home",
+      "courses": "Courses",
+      "courseDetails": "Course Details",
+      "downloads": "Downloads",
+      "materials": "Materials",
+      "educationalMaterials": "Educational Materials",
+      "about": "About",
+      "teacher": "Teacher",
+      "contact": "Contact",
+      "studentLogin": "Student Login"
+    },
   "hero": {
     "title": "Learn Languages, Connect Cultures",
     "subtitle": "Master multiple languages with our innovative bilingual education approach. Join students from around the world in an immersive learning experience.",
@@ -62,22 +63,6 @@
       "feature1": "Beginner to Intermediate levels",
       "feature2": "Cultural immersion",
       "feature3": "Conversation practice"
-    }
-  },
-  "payment": {
-    "title": "Payment Methods",
-    "subtitle": "We accept various payment methods for your convenience",
-    "pichincha": {
-      "title": "Banco Pichincha",
-      "description": "Traditional bank transfer through Banco Pichincha"
-    },
-    "nequi": {
-      "title": "Nequi Colombia",
-      "description": "Digital wallet payments through Nequi Colombia"
-    },
-    "binance": {
-      "title": "Crypto with Binance",
-      "description": "Cryptocurrency payments through Binance platform"
     }
   },
   "about": {
@@ -151,6 +136,75 @@
     "languages": "Languages",
     "social": "Follow Us",
     "rights": "All rights reserved."
+  },
+  "student": {
+    "header": {
+      "welcome": "Welcome, Student",
+      "welcomeStatic": "Welcome",
+      "logout": "Logout"
+    },
+    "welcome": {
+      "greeting": "Hello",
+      "subtitle": "Ready to continue your amazing language adventure?",
+      "encouragement": "You're doing fantastic! Let's keep learning together."
+    },
+    "progress": {
+      "title": "Your Progress",
+      "classesCompleted": "Classes Completed",
+      "currentLevel": "Current Level",
+      "levelDescription": "Keep up the great work!",
+      "firstLogin": "First Login",
+      "loginDescription": "Welcome to our community!"
+    },
+    "actions": {
+      "title": "Quick Actions",
+      "joinClass": {
+        "title": "Join Class",
+        "description": "Click to enter your next language class session",
+        "button": "Enter Class"
+      },
+      "materials": {
+        "title": "Study Materials",
+        "description": "Access your shared Google Doc with lesson materials",
+        "button": "Open Document"
+      }
+    },
+    "login": {
+      "title": "Student Login",
+      "email": "Email",
+      "password": "Password",
+      "submit": "Login"
+    },
+    "notifications": {
+      "fillAll": "Please fill in all fields",
+      "invalidCredentials": "Invalid email or password",
+      "loggedOut": "You have been logged out",
+      "welcomeBack": "Welcome back, {name}!"
+    }
+  },
+  "payment": {
+    "title": "Payment Methods",
+    "subtitle": "We accept various payment methods for your convenience",
+    "labels": {
+      "accountName": "Account Name",
+      "accountNumber": "Account Number",
+      "id": "ID/Passport",
+      "note": "Note",
+      "phone": "Phone",
+      "wallet": "Wallet"
+    },
+    "pichincha": {
+      "title": "Banco Pichincha",
+      "description": "Traditional bank transfer through Banco Pichincha"
+    },
+    "nequi": {
+      "title": "Nequi Colombia",
+      "description": "Digital wallet payments through Nequi Colombia"
+    },
+    "binance": {
+      "title": "Crypto with Binance",
+      "description": "Cryptocurrency payments through Binance platform"
+    }
   },
   "courseDetails": {
     "title": "Course Details",

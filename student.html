@@ -20,12 +20,16 @@
             <div class="nav-container">
                 <div class="nav-logo">
                     <i class="fas fa-graduation-cap"></i>
-                    <span>Narvaez Academy</span>
+                    <span data-i18n="schoolName">Narvaez Academy</span>
+                </div>
+                <div class="nav-language">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="es">ES</button>
                 </div>
                 <div class="nav-right">
                     <div class="student-info">
-                        <span id="studentName">Welcome, Student</span>
-                        <button id="logoutBtn" class="btn btn-outline">Logout</button>
+                        <span id="studentName" data-i18n="student.header.welcome">Welcome, Student</span>
+                        <button id="logoutBtn" class="btn btn-outline" data-i18n="student.header.logout">Logout</button>
                     </div>
                 </div>
             </div>
@@ -38,23 +42,23 @@
             <!-- Welcome Section -->
             <section class="welcome-section">
                 <div class="welcome-content">
-                    <h1>¡Hola <span id="welcomeName">Student</span>! 👋</h1>
-                    <p class="welcome-subtitle">Ready to continue your amazing language adventure?</p>
-                    <p class="welcome-encouragement">You're doing fantastic! Let's keep learning together.</p>
+                    <h1><span id="welcomeGreeting" data-i18n="student.welcome.greeting">Hello</span> <span id="welcomeName">Student</span>! 👋</h1>
+                    <p class="welcome-subtitle" data-i18n="student.welcome.subtitle">Ready to continue your amazing language adventure?</p>
+                    <p class="welcome-encouragement" data-i18n="student.welcome.encouragement">You're doing fantastic! Let's keep learning together.</p>
                 </div>
                
             </section>
 
             <!-- Progress Overview -->
             <section class="progress-section">
-                <h2>Your Progress</h2>
+                <h2 data-i18n="student.progress.title">Your Progress</h2>
                 <div class="progress-grid">
                     <div class="progress-card">
                         <div class="progress-icon">
                             <i class="fas fa-book-open"></i>
                         </div>
                         <div class="progress-info">
-                            <h3>Classes Completed</h3>
+                            <h3 data-i18n="student.progress.classesCompleted">Classes Completed</h3>
                             <div class="progress-numbers">
                                 <span id="classesTaken">0</span> / <span id="totalClasses">0</span>
                             </div>
@@ -69,11 +73,11 @@
                             <i class="fas fa-chart-line"></i>
                         </div>
                         <div class="progress-info">
-                            <h3>Current Level</h3>
+                            <h3 data-i18n="student.progress.currentLevel">Current Level</h3>
                             <div class="level-display">
                                 <span id="currentLevel">Beginner</span>
                             </div>
-                            <p class="level-description">Keep up the great work!</p>
+                            <p class="level-description" data-i18n="student.progress.levelDescription">Keep up the great work!</p>
                         </div>
                     </div>
                     <div class="progress-card">
@@ -81,11 +85,11 @@
                             <i class="fas fa-calendar-check"></i>
                         </div>
                         <div class="progress-info">
-                            <h3>First Login</h3>
+                            <h3 data-i18n="student.progress.firstLogin">First Login</h3>
                             <div class="first-login">
                                 <span id="firstLogin">Today</span>
                             </div>
-                            <p class="login-description">Welcome to our community!</p>
+                            <p class="login-description" data-i18n="student.progress.loginDescription">Welcome to our community!</p>
                         </div>
                     </div>
                 </div>
@@ -93,18 +97,18 @@
 
             <!-- Quick Actions -->
             <section class="actions-section">
-                <h2>Quick Actions</h2>
+                <h2 data-i18n="student.actions.title">Quick Actions</h2>
                 <div class="actions-grid">
                     <div class="action-card primary">
                         <div class="action-icon">
                             <i class="fas fa-video"></i>
                         </div>
                         <div class="action-content">
-                            <h3>Join Class</h3>
-                            <p>Click to enter your next language class session</p>
+                            <h3 data-i18n="student.actions.joinClass.title">Join Class</h3>
+                            <p data-i18n="student.actions.joinClass.description">Click to enter your next language class session</p>
                             <button class="btn btn-primary" id="joinClassBtn">
                                 <i class="fas fa-play"></i>
-                                Enter Class
+                                <span data-i18n="student.actions.joinClass.button">Enter Class</span>
                             </button>
                         </div>
                     </div>
@@ -113,12 +117,58 @@
                             <i class="fas fa-file-alt"></i>
                         </div>
                         <div class="action-content">
-                            <h3>Study Materials</h3>
-                            <p>Access your shared Google Doc with lesson materials</p>
+                            <h3 data-i18n="student.actions.materials.title">Study Materials</h3>
+                            <p data-i18n="student.actions.materials.description">Access your shared Google Doc with lesson materials</p>
                             <button class="btn btn-secondary" id="openDocBtn">
                                 <i class="fas fa-external-link-alt"></i>
-                                Open Document
+                                <span data-i18n="student.actions.materials.button">Open Document</span>
                             </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Payments (visible after login) -->
+            <section id="paymentsSection" class="payment-methods" style="display:none;">
+                <div class="container">
+                    <h2 class="section-title" data-i18n="payment.title">Payment Methods</h2>
+                    <p class="section-subtitle" data-i18n="payment.subtitle">We accept various payment methods for your convenience</p>
+                    <div class="payment-grid">
+                        <div class="payment-card">
+                            <div class="payment-logo">
+                                <img src="images/pichincha.png" alt="Banco Pichincha" class="payment-image">
+                            </div>
+                            <h3 data-i18n="payment.pichincha.title">Banco Pichincha</h3>
+                            <p data-i18n="payment.pichincha.description">Traditional bank transfer through Banco Pichincha</p>
+                            <ul class="payment-details">
+                                <li><strong data-i18n="payment.labels.accountName">Account Name</strong>: Jesús Narváez</li>
+                                <li><strong data-i18n="payment.labels.accountNumber">Account Number</strong>: 0000000000</li>
+                                <li><strong data-i18n="payment.labels.id">ID/Passport</strong>: 0000000000</li>
+                                <li><strong data-i18n="payment.labels.note">Note</strong>: Course payment - Your Name</li>
+                            </ul>
+                        </div>
+                        <div class="payment-card">
+                            <div class="payment-logo">
+                                <img src="images/nequi.webp" alt="Nequi Colombia" class="payment-image">
+                            </div>
+                            <h3 data-i18n="payment.nequi.title">Nequi Colombia</h3>
+                            <p data-i18n="payment.nequi.description">Digital wallet payments through Nequi Colombia</p>
+                            <ul class="payment-details">
+                                <li><strong data-i18n="payment.labels.phone">Phone</strong>: +57 000 000 0000</li>
+                                <li><strong data-i18n="payment.labels.accountName">Account Name</strong>: Jesús Narváez</li>
+                                <li><strong data-i18n="payment.labels.note">Note</strong>: Course payment - Your Name</li>
+                            </ul>
+                        </div>
+                        <div class="payment-card">
+                            <div class="payment-logo">
+                                <img src="images/binance.png" alt="Binance Crypto" class="payment-image">
+                            </div>
+                            <h3 data-i18n="payment.binance.title">Crypto with Binance</h3>
+                            <p data-i18n="payment.binance.description">Cryptocurrency payments through Binance platform</p>
+                            <ul class="payment-details">
+                                <li><strong data-i18n="payment.labels.wallet">Wallet</strong>: USDT (TRC20)</li>
+                                <li><strong data-i18n="payment.labels.note">Note</strong>: Include your full name in the memo</li>
+                            </ul>
                         </div>
                     </div>
                 </div>
@@ -132,20 +182,20 @@
     <div id="loginModal" class="modal">
         <div class="modal-content">
             <div class="modal-header">
-                <h2>Student Login</h2>
+                <h2 data-i18n="student.login.title">Student Login</h2>
                 <span class="close">&times;</span>
             </div>
             <div class="modal-body">
                 <form id="loginForm">
                     <div class="form-group">
-                        <label for="loginEmail">Email</label>
+                        <label for="loginEmail" data-i18n="student.login.email">Email</label>
                         <input type="email" id="loginEmail" name="email" required>
                     </div>
                     <div class="form-group">
-                        <label for="loginPassword">Password</label>
+                        <label for="loginPassword" data-i18n="student.login.password">Password</label>
                         <input type="password" id="loginPassword" name="password" required>
                     </div>
-                    <button type="submit" class="btn btn-primary">Login</button>
+                    <button type="submit" class="btn btn-primary" data-i18n="student.login.submit">Login</button>
                 </form>
             </div>
         </div>
